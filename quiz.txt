@@ -42,7 +42,7 @@
     { "text": "When deciding whether to grant an exception, I consider how the decision affects everyone involved.", "outcome": "consequences", "reverse": false },
     { "text": "Fair policies should protect people's basic freedoms and the commitments they reasonably rely on.", "outcome": "rights", "reverse": false },
     { "text": "I should not treat another person merely as a means to reach a goal, even a worthwhile one.", "outcome": "duty", "reverse": false },
-    { "text": "Ethical courage means trying to act with integrity even when doing so is uncomfortable.", "outcome": "virtue", "reverse": false }
+    { "text": "Ethical courage means trying to act with integrity even when doing so is uncomfortable.", "outcome": "virtue", "reverse": false },
     { "text": "When I only have time to patch some systems, I fix the ones that protect the most people first, even if a smaller group stays exposed longer.", "outcome": "consequences", "reverse": false },
     { "text": "When I only have time to patch some systems, I fix the ones that protect the most people first, even if a smaller group stays exposed longer.", "outcome": "consequences", "reverse": false },
     { "text": "If ransomware has locked a hospital's systems, paying the ransom can be justified if it gets patients care faster, even though it rewards the attackers.", "outcome": "consequences", "reverse": false },
