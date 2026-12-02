@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f2eb">
+  <meta name="description" content="Take a quick personality quiz and discover your result.">
+  <title>Find your kind of magic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="#" data-home aria-label="Quiz home">
+      <span class="wordmark-mark" aria-hidden="true">✳</span>
+      <span data-quiz-title>Little discoveries</span>
+    </a>
+    <span class="header-note">A little quiz, just for you</span>
+  </header>
+
+  <main id="app" class="page-shell" aria-live="polite">
+    <section id="home-screen" class="screen hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> A moment of discovery</p>
+        <h1 data-home-heading>Find your<br><em>kind of magic.</em></h1>
+        <p class="hero-description" data-home-description>
+          A few thoughtful questions can tell you something lovely about yourself. Ready to find out?
+        </p>
+        <button class="button button-primary" id="start-button" type="button">
+          Take the quiz <span aria-hidden="true">↗</span>
+        </button>
+        <p class="time-note"><span aria-hidden="true">◷</span> <span id="question-count">A few quick questions</span></p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-orbit orbit-one"></div>
+        <div class="art-orbit orbit-two"></div>
+        <div class="art-sun"><span>✳</span></div>
+        <div class="art-star star-one">✦</div>
+        <div class="art-star star-two">✧</div>
+        <div class="art-star star-three">·</div>
+        <div class="art-caption">a small journey<br>back to yourself</div>
+      </div>
+    </section>
+
+    <section id="quiz-screen" class="screen quiz-screen" hidden>
+      <div class="quiz-topline">
+        <button class="text-button" id="quit-button" type="button"><span aria-hidden="true">←</span> Back home</button>
+        <span class="step-counter" id="step-counter"></span>
+      </div>
+      <div class="progress-track" role="progressbar" aria-label="Quiz progress" aria-valuemin="0" aria-valuemax="100">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+      <div class="question-content">
+        <p class="eyebrow"><span class="eyebrow-line"></span> Get to know yourself</p>
+        <h1 class="question-heading" id="question-text"></h1>
+        <p class="answer-hint">Choose how much you agree</p>
+        <div class="scale" id="answer-scale" role="group" aria-labelledby="question-text"></div>
+        <div class="scale-labels" aria-hidden="true"><span>Not at all</span><span>Very much</span></div>
+        <div class="quiz-actions">
+          <button class="button button-secondary" id="previous-button" type="button">← Previous</button>
+          <button class="button button-primary" id="next-button" type="button" disabled>
+            <span id="next-label">Next question</span> <span aria-hidden="true">↗</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="results-screen" class="screen results-screen" hidden>
+      <div class="results-heading">
+        <p class="eyebrow"><span class="eyebrow-line"></span> Your little discovery</p>
+        <h1>Your nature,<br><em>revealed.</em></h1>
+        <p class="results-intro">Here’s what your answers say about you.</p>
+      </div>
+      <article class="winner-card" id="winner-card"></article>
+      <section class="ranking-section" aria-labelledby="ranking-title">
+        <div class="ranking-title-row">
+          <h2 id="ranking-title">Your full picture</h2>
+          <span class="ranking-note">Your results, in order</span>
+        </div>
+        <ol class="ranking-list" id="ranking-list"></ol>
+      </section>
+      <div class="results-actions">
+        <button class="button button-primary" id="retake-button" type="button">Take it again <span aria-hidden="true">↻</span></button>
+        <button class="text-button" data-home type="button">Return to home <span aria-hidden="true">↗</span></button>
+      </div>
+    </section>
+
+    <section id="error-screen" class="screen error-screen" hidden>
+      <p class="eyebrow"><span class="eyebrow-line"></span> One small hiccup</p>
+      <h1>We couldn't load<br><em>the quiz.</em></h1>
+      <p class="hero-description" id="error-message">Please check that the quiz data file is available, then refresh the page.</p>
+      <button class="button button-primary" data-home type="button">Back to home <span aria-hidden="true">↗</span></button>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Made for curious minds</span>
+    <span class="footer-sparkle" aria-hidden="true">✳</span>
+    <span>A tiny pause to reflect</span>
+  </footer>
+</body>
+</html>
