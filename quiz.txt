@@ -43,5 +43,20 @@
     { "text": "Fair policies should protect people's basic freedoms and the commitments they reasonably rely on.", "outcome": "rights", "reverse": false },
     { "text": "I should not treat another person merely as a means to reach a goal, even a worthwhile one.", "outcome": "duty", "reverse": false },
     { "text": "Ethical courage means trying to act with integrity even when doing so is uncomfortable.", "outcome": "virtue", "reverse": false }
+    { "text": "When I only have time to patch some systems, I fix the ones that protect the most people first, even if a smaller group stays exposed longer.", "outcome": "consequences", "reverse": false },
+    { "text": "When I only have time to patch some systems, I fix the ones that protect the most people first, even if a smaller group stays exposed longer.", "outcome": "consequences", "reverse": false },
+    { "text": "If ransomware has locked a hospital's systems, paying the ransom can be justified if it gets patients care faster, even though it rewards the attackers.", "outcome": "consequences", "reverse": false },
+    { "text": "Whether to release a security tool publicly should depend mainly on whether defenders will gain more from it than attackers.", "outcome": "consequences", "reverse": false },
+    { "text": "I would not break a company rule, even if breaking it would clearly prevent serious harm to many people.", "outcome": "consequences", "reverse": true },
+    { "text": "Even if monitoring all employee messages would catch an insider threat, employees should be told before their communications are monitored.", "outcome": "rights", "reverse": false },
+    { "text": "A penetration tester should never test systems outside the agreed scope, even if they suspect a serious vulnerability there.", "outcome": "rights", "reverse": false },
+    { "text": "An app should not collect users' location data without clear consent, even if the data is anonymized and used to improve public safety.", "outcome": "rights", "reverse": false },
+    { "text": "If a government agency says it needs user data to stop a serious threat, a company should hand it over even without a warrant.", "outcome": "rights", "reverse": true },
+    { "text": "Using a fake online identity to gather information on a suspected attacker is still deception, and that matters even if the goal is good.", "outcome": "duty", "reverse": false },
+    { "text": "If I promise to keep someone's report confidential, I should keep that promise even when breaking it would make an investigation easier.", "outcome": "duty", "reverse": false },
+    { "text": "Telling a customer a small lie is acceptable if it saves them from worrying about a minor security issue.", "outcome": "duty", "reverse": true },
+    { "text": "When I'm unsure what to do, I picture someone I respect and ask how they would handle it.", "outcome": "virtue", "reverse": false },
+    { "text": "Owning up to a security mistake I made helps me become the professional I want to be, even if no one would have noticed.", "outcome": "virtue", "reverse": false },
+    { "text": "On a team that often skips security reviews, I would rather be known for doing things right than for finishing first.", "outcome": "virtue", "reverse": false },
   ]
 }
