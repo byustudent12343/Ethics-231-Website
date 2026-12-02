@@ -56,6 +56,6 @@
     { "text": "Telling a customer a small lie is acceptable if it saves them from worrying about a minor security issue.", "outcome": "duty", "reverse": true },
     { "text": "When I'm unsure what to do, I picture someone I respect and ask how they would handle it.", "outcome": "virtue", "reverse": false },
     { "text": "Owning up to a security mistake I made helps me become the professional I want to be, even if no one would have noticed.", "outcome": "virtue", "reverse": false },
-    { "text": "On a team that often skips security reviews, I would rather be known for doing things right than for finishing first.", "outcome": "virtue", "reverse": false },
+    { "text": "On a team that often skips security reviews, I would rather be known for doing things right than for finishing first.", "outcome": "virtue", "reverse": false }
   ]
 }
