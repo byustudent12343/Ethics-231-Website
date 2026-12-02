@@ -1,47 +1,47 @@
 {
-  "title": "Find your kind of magic",
-  "shortTitle": "Little discoveries",
+  "title": "Ethical Framework Quiz",
+  "shortTitle": "Ethical Framework Quiz",
   "homeHeading": {
-    "lead": "Find your",
-    "accent": "kind of magic."
+    "lead": "How do you",
+    "accent": "make the hard call?"
   },
-  "intro": "A few thoughtful questions can tell you something lovely about yourself. Ready to find out?",
-  "resultLabel": "nature",
+  "intro": "Explore the ethical frameworks that tend to shape your decisions. There are no right or wrong quiz answers—real dilemmas often call for more than one perspective.",
+  "resultLabel": "ethical framework",
   "estimatedMinutes": 2,
   "outcomes": [
     {
-      "id": "spark",
-      "name": "The Spark",
-      "description": "You bring energy and possibility into the room. Curious and bold, you find inspiration in new ideas and help others see what could be."
+      "id": "consequences",
+      "name": "Utilitarianism (Consequentialism)",
+      "description": "You tend to judge actions by their outcomes and ask which choice produces the greatest overall good or least harm. This consequentialist approach can make impacts and trade-offs visible, especially in cybersecurity decisions that affect many people. Its challenge is that a claimed overall benefit can overlook individual rights or unfairly burden a minority."
     },
     {
-      "id": "anchor",
-      "name": "The Anchor",
-      "description": "You offer steadiness when it matters. Thoughtful and dependable, you make people feel at home and turn good intentions into lasting care."
+      "id": "rights",
+      "name": "Moral Rights",
+      "description": "You tend to ask what people are entitled to and what rights or agreements should be respected. A contractarian perspective can ground rights in shared agreements, while some accounts ground them in universal principles or God. Considering both negative rights (freedoms from interference) and positive rights (entitlements to support or action) highlights consent, privacy, and fairness. Its challenge is that rights can conflict."
     },
     {
-      "id": "compass",
-      "name": "The Compass",
-      "description": "You have a gift for seeing the bigger picture. Open-minded and perceptive, you follow your curiosity and help others find their way forward."
+      "id": "duty",
+      "name": "Moral Duty (Kantian Ethics)",
+      "description": "You tend to focus on whether an action follows a principle you could will everyone to follow. This duty-based approach emphasizes consistency, honesty, and treating people as ends in themselves—not merely as tools for a goal. Its challenge is that duties can conflict, and strict rules may leave consequences underexplored."
     },
     {
-      "id": "bloom",
-      "name": "The Bloom",
-      "description": "You notice the small things that make life richer. Warm and imaginative, you create beauty from everyday moments and encourage others to grow."
+      "id": "virtue",
+      "name": "Virtue Ethics",
+      "description": "You tend to ask what a person of good character—honest, fair, compassionate, and courageous—would do. Virtue ethics focuses on developing good character and habits, rather than judging only outcomes or rules. Its challenge is that virtues can be interpreted differently, so reflection and attention to others still matter."
     }
   ],
   "questions": [
-    { "text": "I feel most alive when I'm exploring something new.", "outcome": "spark", "reverse": false },
-    { "text": "My friends can count on me to keep my word.", "outcome": "anchor", "reverse": false },
-    { "text": "I often find myself thinking about the bigger meaning of things.", "outcome": "compass", "reverse": false },
-    { "text": "I notice little details that other people might miss.", "outcome": "bloom", "reverse": false },
-    { "text": "A change of plans sounds more exciting than stressful.", "outcome": "spark", "reverse": false },
-    { "text": "I feel good when I can make someone else's day a little easier.", "outcome": "anchor", "reverse": false },
-    { "text": "I like following a question wherever it leads.", "outcome": "compass", "reverse": false },
-    { "text": "Making something with my hands or imagination helps me feel like myself.", "outcome": "bloom", "reverse": false },
-    { "text": "I would rather try an uncertain path than wonder what might have happened.", "outcome": "spark", "reverse": false },
-    { "text": "In a group, I naturally help people feel included.", "outcome": "anchor", "reverse": false },
-    { "text": "I enjoy looking at a problem from a completely different angle.", "outcome": "compass", "reverse": false },
-    { "text": "I make time to slow down and appreciate the moment I'm in.", "outcome": "bloom", "reverse": false }
+    { "text": "When choices are difficult, I first consider who may benefit or be harmed by each outcome.", "outcome": "consequences", "reverse": false },
+    { "text": "Even when an action could help many people, it should respect individuals' rights and consent.", "outcome": "rights", "reverse": false },
+    { "text": "Before acting, I ask whether I would want everyone in a similar situation to follow the same principle.", "outcome": "duty", "reverse": false },
+    { "text": "In a tough decision, I ask what an honest and compassionate person would do.", "outcome": "virtue", "reverse": false },
+    { "text": "In a cybersecurity decision, I weigh the likely total harm of disclosing a vulnerability now versus waiting.", "outcome": "consequences", "reverse": false },
+    { "text": "People should have a meaningful say in how their personal information is collected and used.", "outcome": "rights", "reverse": false },
+    { "text": "A good result does not automatically make deception or breaking a promise acceptable.", "outcome": "duty", "reverse": false },
+    { "text": "Ethical decision-making depends partly on building good habits, not just following rules in the moment.", "outcome": "virtue", "reverse": false },
+    { "text": "When deciding whether to grant an exception, I consider how the decision affects everyone involved.", "outcome": "consequences", "reverse": false },
+    { "text": "Fair policies should protect people's basic freedoms and the commitments they reasonably rely on.", "outcome": "rights", "reverse": false },
+    { "text": "I should not treat another person merely as a means to reach a goal, even a worthwhile one.", "outcome": "duty", "reverse": false },
+    { "text": "Ethical courage means trying to act with integrity even when doing so is uncomfortable.", "outcome": "virtue", "reverse": false }
   ]
 }
