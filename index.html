@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f5f2eb">
-  <meta name="description" content="Take a quick personality quiz and discover your result.">
+  <meta name="theme-color" content="#f4f7fb">
+  <meta name="description" content="Explore the ethical frameworks that influence your decisions with this reflective educational quiz.">
   <title>Find your kind of magic</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,16 +15,14 @@
 <body>
   <header class="site-header">
     <a class="wordmark" href="#" data-home aria-label="Quiz home">
-      <span class="wordmark-mark" aria-hidden="true">✳</span>
       <span data-quiz-title>Little discoveries</span>
     </a>
-    <span class="header-note">A little quiz, just for you</span>
   </header>
 
   <main id="app" class="page-shell" aria-live="polite">
     <section id="home-screen" class="screen hero">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="eyebrow-line"></span> A moment of discovery</p>
+        <p class="eyebrow"><span class="eyebrow-line"></span> A framework for reflection</p>
         <h1 data-home-heading>Find your<br><em>kind of magic.</em></h1>
         <p class="hero-description" data-home-description>
           A few thoughtful questions can tell you something lovely about yourself. Ready to find out?
@@ -33,15 +31,6 @@
           Take the quiz <span aria-hidden="true">↗</span>
         </button>
         <p class="time-note"><span aria-hidden="true">◷</span> <span id="question-count">A few quick questions</span></p>
-      </div>
-      <div class="hero-art" aria-hidden="true">
-        <div class="art-orbit orbit-one"></div>
-        <div class="art-orbit orbit-two"></div>
-        <div class="art-sun"><span>✳</span></div>
-        <div class="art-star star-one">✦</div>
-        <div class="art-star star-two">✧</div>
-        <div class="art-star star-three">·</div>
-        <div class="art-caption">a small journey<br>back to yourself</div>
       </div>
     </section>
 
@@ -54,7 +43,7 @@
         <div class="progress-fill" id="progress-fill"></div>
       </div>
       <div class="question-content">
-        <p class="eyebrow"><span class="eyebrow-line"></span> Get to know yourself</p>
+        <p class="eyebrow"><span class="eyebrow-line"></span> Explore your perspective</p>
         <h1 class="question-heading" id="question-text"></h1>
         <p class="answer-hint">Choose how much you agree</p>
         <div class="scale" id="answer-scale" role="group" aria-labelledby="question-text"></div>
@@ -70,9 +59,9 @@
 
     <section id="results-screen" class="screen results-screen" hidden>
       <div class="results-heading">
-        <p class="eyebrow"><span class="eyebrow-line"></span> Your little discovery</p>
-        <h1>Your nature,<br><em>revealed.</em></h1>
-        <p class="results-intro">Here’s what your answers say about you.</p>
+        <p class="eyebrow"><span class="eyebrow-line"></span> Your ethical perspective</p>
+        <h1>A closer look at<br><em>your framework.</em></h1>
+        <p class="results-intro">Your responses suggest the following ethical frameworks.</p>
       </div>
       <article class="winner-card" id="winner-card"></article>
       <section class="ranking-section" aria-labelledby="ranking-title">
@@ -89,17 +78,12 @@
     </section>
 
     <section id="error-screen" class="screen error-screen" hidden>
-      <p class="eyebrow"><span class="eyebrow-line"></span> One small hiccup</p>
-      <h1>We couldn't load<br><em>the quiz.</em></h1>
+      <p class="eyebrow"><span class="eyebrow-line"></span> Loading issue</p>
+      <h1>Quiz data<br><em>unavailable.</em></h1>
       <p class="hero-description" id="error-message">Please check that the quiz data file is available, then refresh the page.</p>
       <button class="button button-primary" data-home type="button">Back to home <span aria-hidden="true">↗</span></button>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <span>Made for curious minds</span>
-    <span class="footer-sparkle" aria-hidden="true">✳</span>
-    <span>A tiny pause to reflect</span>
-  </footer>
 </body>
 </html>
