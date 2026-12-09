@@ -7,7 +7,7 @@
   },
   "intro": "Explore the ethical frameworks that tend to shape your decisions. There are no right or wrong quiz answers—real dilemmas often call for more than one perspective.",
   "resultLabel": "ethical framework",
-  "estimatedMinutes": 8,
+  "estimatedMinutes": 10,
   "outcomes": [
     {
       "id": "consequences",
