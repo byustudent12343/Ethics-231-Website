@@ -230,3 +230,17 @@ h1 em { color: var(--navy); font-family: var(--serif); font-weight: 500; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
 }
+
+.disclaimer {
+  max-width: 760px;
+  margin: 26px auto 0;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: #f9fbfd;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+.disclaimer strong { color: var(--ink); }
+.disclaimer-short { max-width: 520px; margin-top: 14px; font-size: 11px; text-align: center; }
