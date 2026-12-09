@@ -7,55 +7,181 @@
   },
   "intro": "Explore the ethical frameworks that tend to shape your decisions. There are no right or wrong quiz answers—real dilemmas often call for more than one perspective.",
   "resultLabel": "ethical framework",
-  "estimatedMinutes": 4,
+  "estimatedMinutes": 8,
   "outcomes": [
     {
       "id": "consequences",
       "name": "Utilitarianism (Consequentialism)",
-      "description": "You tend to judge actions by their outcomes and ask which choice produces the greatest overall good or least harm. This consequentialist approach can make impacts and trade-offs visible, especially in cybersecurity decisions that affect many people. Its challenge is that a claimed overall benefit can overlook individual rights or unfairly burden a minority."
+      "description": "You tend to judge actions by their outcomes and ask which choice produces the greatest overall good or least harm. This consequentialist approach can make impacts and trade-offs visible, especially in cybersecurity decisions that affect many people. Its challenge is that a claimed overall benefit can overlook individual rights or unfairly burden a minority.",
+      "pitfall": "Justifying harm to a few people because the numbers favor the many, or treating uncertain predictions about outcomes as if they were facts.",
+      "challenge": "The next time you make a decision this week, ask who would carry the cost of it, not just whether the total comes out ahead."
     },
     {
       "id": "rights",
       "name": "Moral Rights",
-      "description": "You tend to ask what people are entitled to and what rights or agreements should be respected. A contractarian perspective can ground rights in shared agreements, while some accounts ground them in universal principles or God. Considering both negative rights (freedoms from interference) and positive rights (entitlements to support or action) highlights consent, privacy, and fairness. Its challenge is that rights can conflict."
+      "description": "You tend to ask what people are entitled to and what rights or agreements should be respected. A contractarian perspective can ground rights in shared agreements, while some accounts ground them in universal principles or God. Considering both negative rights (freedoms from interference) and positive rights (entitlements to support or action) highlights consent, privacy, and fairness. Its challenge is that rights can conflict.",
+      "pitfall": "Treating a checked consent box as the end of the question, or getting stuck when two people's rights conflict and no rule decides between them.",
+      "challenge": "Notice one app or service you use that asks for permissions. Ask whether you actually understood what you agreed to."
     },
     {
       "id": "duty",
       "name": "Moral Duty (Kantian Ethics)",
-      "description": "You tend to focus on whether an action follows a principle you could will everyone to follow. This duty-based approach emphasizes consistency, honesty, and treating people as ends in themselves—not merely as tools for a goal. Its challenge is that duties can conflict, and strict rules may leave consequences underexplored."
+      "description": "You tend to focus on whether an action follows a principle you could will everyone to follow. This duty-based approach emphasizes consistency, honesty, and treating people as ends in themselves—not merely as tools for a goal. Its challenge is that duties can conflict, and strict rules may leave consequences underexplored.",
+      "pitfall": "Following a rule even when it clearly leads to serious harm, or using “that's the rule” to avoid thinking a situation through.",
+      "challenge": "Pick one rule you follow without thinking. Ask whether you could explain why it exists, and when it might not apply."
     },
     {
       "id": "virtue",
       "name": "Virtue Ethics",
-      "description": "You tend to ask what a person of good character—honest, fair, compassionate, and courageous—would do. Virtue ethics focuses on developing good character and habits, rather than judging only outcomes or rules. Its challenge is that virtues can be interpreted differently, so reflection and attention to others still matter."
+      "description": "You tend to ask what a person of good character—honest, fair, compassionate, and courageous—would do. Virtue ethics focuses on developing good character and habits, rather than judging only outcomes or rules. Its challenge is that virtues can be interpreted differently, so reflection and attention to others still matter.",
+      "pitfall": "Assuming good intentions make an action right, or having no clear answer when people you respect would act differently.",
+      "challenge": "When you face a hard choice this week, ask what the person you want to become would do, then check whether the outcome actually helps."
     }
   ],
   "questions": [
-    { "text": "A newly discovered flaw puts many users at moderate risk, while another puts a small group at severe risk. I would prioritize the response expected to prevent the greatest total harm.", "outcome": "consequences", "reverse": false },
-    { "text": "A service could personalize its features by combining customer data from several sources without asking first. I would oppose that use unless customers had meaningfully consented.", "outcome": "rights", "reverse": false },
-    { "text": "A launch deadline is approaching, but key security tests are incomplete. I would refuse to certify the release until the tests are finished, even if that delays launch.", "outcome": "duty", "reverse": false },
-    { "text": "A colleague accidentally exposes confidential data during a deployment. I would help contain the incident and address the mistake honestly rather than hide it or assign blame.", "outcome": "virtue", "reverse": false },
-    { "text": "In a cybersecurity decision, I weigh the likely total harm of disclosing a vulnerability now versus waiting.", "outcome": "consequences", "reverse": false },
-    { "text": "A vendor requests users' contact lists for a feature that does not need them. I would reject the request unless users could make a clear, voluntary choice.", "outcome": "rights", "reverse": false },
-    { "text": "A manager asks me to withhold a known security issue from a customer until after a contract renewal. I would give the customer an honest account, even if it costs the company a sale.", "outcome": "duty", "reverse": false },
-    { "text": "A teammate takes credit for security work they did not do. I would make sure the people who contributed receive fair recognition, even if speaking up feels uncomfortable.", "outcome": "virtue", "reverse": false },
-    { "text": "When deciding whether to grant an exception, I consider how the decision affects everyone involved.", "outcome": "consequences", "reverse": false },
-    { "text": "A new monitoring policy would collect employees' personal data outside work hours. I would object unless it set clear limits and told employees what was being collected.", "outcome": "rights", "reverse": false },
-    { "text": "My supervisor asks me to sign off on a security review I did not complete. I would decline because I cannot honestly endorse work I have not done.", "outcome": "duty", "reverse": false },
-    { "text": "A senior colleague dismisses a security concern I raise. I would calmly present the evidence again and involve the appropriate reviewer rather than stay silent.", "outcome": "virtue", "reverse": false },
-    { "text": "When I only have time to patch some systems, I fix the ones that protect the most people first, even if a smaller group stays exposed longer.", "outcome": "consequences", "reverse": false },
-    { "text": "If ransomware has locked a hospital's systems, paying the ransom can be justified if it gets patients care faster, even though it rewards the attackers.", "outcome": "consequences", "reverse": false },
-    { "text": "Whether to release a security tool publicly should depend mainly on whether defenders will gain more from it than attackers.", "outcome": "consequences", "reverse": false },
-    { "text": "I would not break a company rule, even if breaking it would clearly prevent serious harm to many people.", "outcome": "consequences", "reverse": true },
-    { "text": "Even if monitoring all employee messages would catch an insider threat, employees should be told before their communications are monitored.", "outcome": "rights", "reverse": false },
-    { "text": "A penetration tester should never test systems outside the agreed scope, even if they suspect a serious vulnerability there.", "outcome": "rights", "reverse": false },
-    { "text": "An app should not collect users' location data without clear consent, even if the data is anonymized and used to improve public safety.", "outcome": "rights", "reverse": false },
-    { "text": "If a government agency says it needs user data to stop a serious threat, a company should hand it over even without a warrant.", "outcome": "rights", "reverse": true },
-    { "text": "Using a fake online identity to gather information on a suspected attacker is still deception, and that matters even if the goal is good.", "outcome": "duty", "reverse": false },
-    { "text": "If I promise to keep someone's report confidential, I should keep that promise even when breaking it would make an investigation easier.", "outcome": "duty", "reverse": false },
-    { "text": "Telling a customer a small lie is acceptable if it saves them from worrying about a minor security issue.", "outcome": "duty", "reverse": true },
-    { "text": "When I'm unsure what to do, I picture someone I respect and ask how they would handle it.", "outcome": "virtue", "reverse": false },
-    { "text": "Owning up to a security mistake I made helps me become the professional I want to be, even if no one would have noticed.", "outcome": "virtue", "reverse": false },
-    { "text": "On a team that often skips security reviews, I would rather be known for doing things right than for finishing first.", "outcome": "virtue", "reverse": false }
+    {
+      "text": "If monitoring all employee messages would stop an insider threat that could harm thousands of customers, it is justified even without telling employees first.",
+      "outcome": "consequences",
+      "opposes": "rights",
+      "reverse": false
+    },
+    {
+      "text": "A city should use facial recognition in public spaces if it would significantly reduce violent crime, even though people never agreed to be scanned.",
+      "outcome": "consequences",
+      "opposes": "rights",
+      "reverse": false
+    },
+    {
+      "text": "An app should never share users' location data without consent, even if sharing it anonymously would help emergency services save lives.",
+      "outcome": "rights",
+      "opposes": "consequences",
+      "reverse": false
+    },
+    {
+      "text": "A company should refuse to hand user data to the government without a warrant, even if the government says it would help stop a serious threat.",
+      "outcome": "rights",
+      "opposes": "consequences",
+      "reverse": false
+    },
+    {
+      "text": "Lying to an attacker during a ransomware negotiation is fine if it buys time to restore a hospital's systems.",
+      "outcome": "consequences",
+      "opposes": "duty",
+      "reverse": false
+    },
+    {
+      "text": "I would break a promise to keep a coworker's mistake secret if reporting it would prevent a larger security incident.",
+      "outcome": "consequences",
+      "opposes": "duty",
+      "reverse": false
+    },
+    {
+      "text": "If I promise to keep someone's report confidential, I should keep that promise even when breaking it would make an investigation much easier.",
+      "outcome": "duty",
+      "opposes": "consequences",
+      "reverse": false
+    },
+    {
+      "text": "I would not access a system without authorization, even if doing so would clearly stop an attack already in progress.",
+      "outcome": "duty",
+      "opposes": "consequences",
+      "reverse": false
+    },
+    {
+      "text": "A company can quietly patch a vulnerability without telling customers if announcing it would cause more panic and harm than the bug itself.",
+      "outcome": "consequences",
+      "opposes": "virtue",
+      "reverse": false
+    },
+    {
+      "text": "It doesn't really matter why someone reports a vulnerability, whether for fame, money, or the right reasons, as long as it gets fixed.",
+      "outcome": "consequences",
+      "opposes": "virtue",
+      "reverse": false
+    },
+    {
+      "text": "Cutting corners on a security review says something about who I am, even if no one would find out and no one would be harmed.",
+      "outcome": "virtue",
+      "opposes": "consequences",
+      "reverse": false
+    },
+    {
+      "text": "I would rather be someone who refuses to use leaked data, even if using it would help catch a criminal.",
+      "outcome": "virtue",
+      "opposes": "consequences",
+      "reverse": false
+    },
+    {
+      "text": "If my manager asks me to read a coworker's private messages, my coworker's right to privacy matters more than my obligation to follow instructions.",
+      "outcome": "rights",
+      "opposes": "duty",
+      "reverse": false
+    },
+    {
+      "text": "Users have a right to know about a data breach right away, even if I signed an agreement to keep it confidential until the investigation ends.",
+      "outcome": "rights",
+      "opposes": "duty",
+      "reverse": false
+    },
+    {
+      "text": "Once I've agreed to a penetration test's scope, I must stay within it, even if I suspect users' data is being stolen on a system outside that scope.",
+      "outcome": "duty",
+      "opposes": "rights",
+      "reverse": false
+    },
+    {
+      "text": "If company policy requires me to report any employee who visits a flagged website, I should report them, even if it exposes something about their private life.",
+      "outcome": "duty",
+      "opposes": "rights",
+      "reverse": false
+    },
+    {
+      "text": "If users agreed to the terms of service, a company has done nothing wrong by collecting their data, even if most of them didn't really understand what they agreed to.",
+      "outcome": "rights",
+      "opposes": "virtue",
+      "reverse": false
+    },
+    {
+      "text": "A friend has the right to make their own choices about their online security, so I shouldn't pressure them to stop reusing passwords.",
+      "outcome": "rights",
+      "opposes": "virtue",
+      "reverse": false
+    },
+    {
+      "text": "If a friend posts personal information that could get them hacked, a caring friend would say something, even though it is technically their business.",
+      "outcome": "virtue",
+      "opposes": "rights",
+      "reverse": false
+    },
+    {
+      "text": "Whether an action is right depends more on a person's intentions and character than on whether anyone's rights were technically violated.",
+      "outcome": "virtue",
+      "opposes": "rights",
+      "reverse": false
+    },
+    {
+      "text": "It is wrong to lie even to spare someone's feelings, such as telling a coworker their weak security report looks good.",
+      "outcome": "duty",
+      "opposes": "virtue",
+      "reverse": false
+    },
+    {
+      "text": "The right thing to do is whatever the rules require, even when my instincts tell me a situation calls for an exception.",
+      "outcome": "duty",
+      "opposes": "virtue",
+      "reverse": false
+    },
+    {
+      "text": "When I'm unsure what to do, I think about how someone I respect would handle it, rather than looking up what the policy says.",
+      "outcome": "virtue",
+      "opposes": "duty",
+      "reverse": false
+    },
+    {
+      "text": "Owning up to a mistake matters mostly because it helps me become the person I want to be, not because a rule requires it.",
+      "outcome": "virtue",
+      "opposes": "duty",
+      "reverse": false
+    }
   ]
 }

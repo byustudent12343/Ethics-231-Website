@@ -77,6 +77,12 @@ function getRankedResults() {
     const value = question.reverse ? 6 - answers[index] : answers[index];
     scores[question.outcome] += value;
     questionCounts[question.outcome] += 1;
+    // A question can pit two frameworks against each other:
+    // agreeing scores "outcome", disagreeing scores "opposes".
+    if (question.opposes) {
+      scores[question.opposes] += 6 - value;
+      questionCounts[question.opposes] += 1;
+    }
   });
 
   return quizData.outcomes
@@ -95,16 +101,46 @@ function renderResults() {
   const winnerCard = document.querySelector("#winner-card");
   winnerCard.replaceChildren();
 
+  // If the top scores are within a few points, don't pretend one framework "won".
+  const TIE_MARGIN = 5;
+  const close = ranked.filter((outcome) => winner.percentage - outcome.percentage <= TIE_MARGIN);
+  const balanced = close.length > 1;
+
   const label = document.createElement("p");
   label.className = "winner-label";
   label.textContent = `Your ${quizData.resultLabel || "result"}`;
   const name = document.createElement("h2");
   name.className = "winner-name";
-  name.textContent = winner.name;
   const description = document.createElement("p");
   description.className = "winner-description";
-  description.textContent = winner.description;
+  const pitfall = document.createElement("p");
+  pitfall.className = "winner-extra";
+  const challenge = document.createElement("p");
+  challenge.className = "winner-extra";
+
+  if (balanced) {
+    const names = close.map((outcome) => outcome.name);
+    const list = names.length === 2 ? names.join(" and ")
+      : `${names.slice(0, -1).join(", ")}, and ${names[names.length - 1]}`;
+    name.textContent = "A balanced perspective";
+    description.textContent =
+      `Your answers drew on ${list} about equally. Many people mix frameworks depending on the situation. ` +
+      "The ranking below shows how much you leaned on each one.";
+    pitfall.innerHTML = "<strong>Watch out for:</strong> ";
+    pitfall.append("inconsistency, such as reaching for whichever framework supports the answer you already wanted.");
+    challenge.innerHTML = "<strong>Try this:</strong> ";
+    challenge.append("Next time you make a hard choice, notice which kind of reason you reach for first: outcomes, rights, rules, or character.");
+  } else {
+    name.textContent = winner.name;
+    description.textContent = winner.description;
+    pitfall.innerHTML = "<strong>Watch out for:</strong> ";
+    pitfall.append(winner.pitfall || "");
+    challenge.innerHTML = "<strong>Try this:</strong> ";
+    challenge.append(winner.challenge || "");
+  }
   winnerCard.append(label, name, description);
+  if (balanced || winner.pitfall) winnerCard.append(pitfall);
+  if (balanced || winner.challenge) winnerCard.append(challenge);
 
   const list = document.querySelector("#ranking-list");
   list.replaceChildren();
@@ -122,6 +158,12 @@ function renderResults() {
     resultDescription.className = "rank-description";
     resultDescription.textContent = outcome.description;
     details.append(resultName, resultDescription);
+    if (outcome.pitfall) {
+      const resultPitfall = document.createElement("p");
+      resultPitfall.className = "rank-pitfall";
+      resultPitfall.textContent = `Watch out for: ${outcome.pitfall}`;
+      details.append(resultPitfall);
+    }
     const score = document.createElement("span");
     score.className = "rank-score";
     score.textContent = `${outcome.percentage}%`;
@@ -191,7 +233,8 @@ function validateQuiz(data) {
       data.outcomes.some((outcome) => !outcome || typeof outcome.id !== "string" ||
       typeof outcome.name !== "string" || typeof outcome.description !== "string") ||
       data.questions.some((question) => !question || typeof question.text !== "string" ||
-      !outcomeIds.has(question.outcome) || typeof question.reverse !== "boolean")) {
+      !outcomeIds.has(question.outcome) || typeof question.reverse !== "boolean" ||
+      (question.opposes !== undefined && (!outcomeIds.has(question.opposes) || question.opposes === question.outcome)))) {
     throw new Error("Please check quiz.txt: every outcome needs a unique id, name, and description; each question needs text, a valid outcome id, and a true/false reverse value.");
   }
   const questionOutcomes = new Set(data.questions.map((question) => question.outcome));

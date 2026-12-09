@@ -244,3 +244,6 @@ h1 em { color: var(--navy); font-family: var(--serif); font-weight: 500; }
 }
 .disclaimer strong { color: var(--ink); }
 .disclaimer-short { max-width: 520px; margin-top: 14px; font-size: 11px; text-align: center; }
+.winner-extra { position: relative; z-index: 1; max-width: 620px; margin: 12px 0 0; color: #e0e9f1; font-size: 13px; line-height: 1.7; }
+.winner-extra strong { color: white; }
+.rank-pitfall { margin: 6px 0 0; color: var(--navy); font-size: 11px; line-height: 1.55; }
