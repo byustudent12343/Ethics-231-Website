@@ -112,7 +112,7 @@
       "reverse": false
     },
     {
-      "text": "If my manager asks me to read a coworker's private messages, my coworker's right to privacy matters more than my obligation to follow instructions.",
+      "text": "If I promised to help with an internal investigation, I should still refuse to read a coworker's private messages, because their right to privacy outweighs my promise.",
       "outcome": "rights",
       "opposes": "duty",
       "reverse": false
@@ -130,7 +130,7 @@
       "reverse": false
     },
     {
-      "text": "If company policy requires me to report any employee who visits a flagged website, I should report them, even if it exposes something about their private life.",
+      "text": "If I've given my word that I will report every security violation I see, I should keep it, even when reporting a coworker would expose something about their private life.",
       "outcome": "duty",
       "opposes": "rights",
       "reverse": false
@@ -148,7 +148,7 @@
       "reverse": false
     },
     {
-      "text": "If a friend posts personal information that could get them hacked, a caring friend would say something, even though it is technically their business.",
+      "text": "If a friend posts personal information online that could get them hacked, a caring friend would warn them, even though what they share is their own choice.",
       "outcome": "virtue",
       "opposes": "rights",
       "reverse": false
@@ -166,7 +166,7 @@
       "reverse": false
     },
     {
-      "text": "The right thing to do is whatever the rules require, even when my instincts tell me a situation calls for an exception.",
+      "text": "I should act only on principles I would accept everyone following, even when my instincts tell me this situation is an exception.",
       "outcome": "duty",
       "opposes": "virtue",
       "reverse": false

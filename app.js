@@ -86,13 +86,14 @@ function getRankedResults() {
   });
 
   return quizData.outcomes
-    .map((outcome, order) => ({
-      ...outcome,
-      order,
-      score: scores[outcome.id],
-      percentage: Math.round((scores[outcome.id] / (questionCounts[outcome.id] * 5)) * 100)
-    }))
-    .sort((a, b) => b.percentage - a.percentage || a.order - b.order);
+    .map((outcome, order) => {
+      // Rescale so the lowest possible score is 0% and the highest is 100%
+      // (each answer is worth 1-5 points, so a framework's minimum is 1 point per question).
+      const count = questionCounts[outcome.id];
+      const exact = ((scores[outcome.id] - count) / (count * 4)) * 100;
+      return { ...outcome, order, score: scores[outcome.id], exact, percentage: Math.round(exact) };
+    })
+    .sort((a, b) => b.exact - a.exact || a.order - b.order);
 }
 
 function renderResults() {
@@ -103,7 +104,7 @@ function renderResults() {
 
   // If the top scores are within a few points, don't pretend one framework "won".
   const TIE_MARGIN = 5;
-  const close = ranked.filter((outcome) => winner.percentage - outcome.percentage <= TIE_MARGIN);
+  const close = ranked.filter((outcome) => winner.exact - outcome.exact <= TIE_MARGIN);
   const balanced = close.length > 1;
 
   const label = document.createElement("p");
@@ -198,7 +199,7 @@ document.querySelectorAll("[data-home]").forEach((button) => button.addEventList
 
 async function loadQuiz() {
   try {
-    const response = await fetch("./quiz.txt");
+    const response = await fetch("./quiz.txt", { cache: "no-cache" });
     if (!response.ok) throw new Error(`The quiz data request failed (${response.status}).`);
     const data = await response.json();
     validateQuiz(data);
@@ -215,6 +216,7 @@ async function loadQuiz() {
     document.querySelector("[data-home-description]").textContent = data.intro;
     document.querySelector("#question-count").textContent =
       `${data.questions.length} thoughtful questions · about ${data.estimatedMinutes || 2} minutes`;
+    document.querySelector("#start-button").disabled = false;
   } catch (error) {
     showError(error instanceof Error ? error.message : "The quiz data file could not be loaded.");
   }
